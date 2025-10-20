@@ -28,4 +28,47 @@
       <button>Interaktiv</button>
     </section>
   </body>
+  <section id="javascript-section">
+    <h2>style.css:</h2>
+    <pre><code id="code-pre"></code></pre>
+  </section>
+  <script>
+    window.addEventListener("DOMContentLoaded", () => {
+      fetch("style.css")
+        .then((fileContent) => fileContent.text())
+        .then((fileContentString) => {
+          document.getElementById("code-pre").textContent = fileContentString;
+        });
+    });
+  </script>
+
+  <style>
+    #javascript-section {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-flow: column nowrap;
+
+      width: 100svw;
+
+      padding: 2.5rem;
+    }
+
+    #javascript-section pre {
+      display: flex;
+      justify-content: flex-start;
+      align-items: center;
+      flex-flow: row nowrap;
+
+      width: 80svw;
+      max-width: fit-content;
+      overflow: scroll;
+
+      margin: 1.5rem;
+      padding: 1.5rem;
+
+      border: 0.3rem solid var(--accent);
+      background-color: var(--bg-alt);
+    }
+  </style>
 </html>
