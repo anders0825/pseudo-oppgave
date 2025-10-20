@@ -1,0 +1,156 @@
+/* 
+Colors: 
+
+Monochrome:
+  --text: #f1eae7;
+  --bg-main: #151517;
+  --bg-alt: #3f3f43;
+  --accent: #b0b1bc;
+  --accent-alt: #6b6b6f;
+
+Deep-sea:
+  --text: #e0e1dd;
+  --bg-main: #09131d;
+  --bg-alt: #151d2d;
+  --accent: #415a77;
+  --accent-alt: #5d7493;
+
+
+Benjamin Moore:
+    --text: #364042;
+    --bg-alt: #F0E2D2;
+    --bg-main: #EFEEE5;
+    --accent: #D18266;
+    --bg-foot: #5B6D92;
+    --accent-alt: #D5E3E6;
+
+*/
+
+:root {
+  --text: #ded7ca;
+  --bg-main: #111b25;
+  --bg-alt: #1b2435;
+  --accent: #607ea9;
+  --accent-alt: #415770;
+}
+
+html {
+  scroll-behavior: smooth;
+
+  background-color: var(--bg-main);
+
+  font-size: 16px; /* 1rem = 16px */
+}
+
+* {
+  box-sizing: border-box;
+
+  padding: 0;
+  margin: 0;
+
+  line-height: 1.5;
+}
+
+body {
+  width: 100svw;
+
+  background-color: var(--bg-main);
+
+  color: var(--text);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#task-cont {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-flow: column nowrap;
+  gap: 0.5rem;
+
+  padding: 50px;
+}
+
+h1::before {
+  content: " - ";
+  color: var(--accent);
+  font-weight: 1000;
+}
+
+ul {
+  display: flex;
+  flex-flow: column nowrap;
+  gap: 5px;
+
+  padding: 1rem 2rem;
+  min-width: 250px;
+  background-color: var(--bg-alt);
+  border-radius: 5px;
+}
+
+li {
+  padding: 5px;
+  border-radius: 5px;
+  width: 100%;
+  background-color: var(--bg-main);
+}
+
+li::after {
+  content: " *";
+  font-size: 1.3rem;
+  font-weight: 1000;
+  color: var(--accent);
+}
+
+li:nth-child(odd) {
+  background-color: var(--accent-alt);
+}
+
+li:first-child {
+  color: aqua;
+}
+
+li:last-child {
+  color: aquamarine;
+}
+
+li:not(:nth-child(even)) {
+  font-family: monospace;
+}
+
+button {
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+
+  background-color: var(--accent);
+  border: 3px solid var(--accent-alt);
+
+  justify-self: unset;
+}
+
+button:hover {
+  filter: brightness(85%);
+}
+
+button:active {
+  filter: brightness(70%);
+}
+
+/* Extra oppgave nth-of-type() */
+
+/* li:nth-of-type(1) {
+  text-decoration: overline;
+}
+
+li:nth-of-type(2) {
+  text-decoration: line-through;
+  font-style: italic;
+}
+
+li:nth-of-type(3) {
+  text-decoration: underline;
+} */ 
+
+/* Skjønte ikke extra oppgaven, 
+hvordan focus'er en text; må det ikke være en button eller input
+en dekorativ box med before og after; skønte bare ikke hva en var ute etter her, lage et psudo element med position absolut med border?
+ */
